@@ -6,6 +6,5 @@
 - [Architecture](Architecture)
 - [API Reference](API-Reference)
 - [Operations and Deployment](Operations-and-Deployment)
-- [Security Model](Security-Model)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
